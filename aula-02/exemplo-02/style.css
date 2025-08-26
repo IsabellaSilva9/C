@@ -1,0 +1,22 @@
+body{
+    background-color: #d6cdbb;
+}
+*{
+    margin: 0;
+}
+
+.header{
+
+    background-color: #482807;
+    color : #9b5668
+   
+}
+    p{
+    font-size: 35px;
+    font-family: fantasy;
+}
+
+    h1{
+    font-size: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

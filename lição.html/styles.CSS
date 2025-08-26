@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#002f26 ;
+    background-color: #075045;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0;
+}
+.header{
+    background-color: #033f35;
+    color: #0d7063;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px; 
+    margin-bottom: 2rem;
+    box-shadow: 0 4px #011f1a ;
+}
+.header h1{
+    font-size: 3.2rem;
+    font-weight: 1000;
+    color:aliceblue
+}
+.main{
+    background-color: #0d7063;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px #011f1a;
+    margin-bottom: 2rem;
+}
+.section{
+    margin-bottom: 3rem;
+    padding-bottom: 5rem;
+    border-bottom: 2px solid#ffffff;
+}
+section h2 {
+  color :#c4ffc9;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #ffffff;
+  display: inline-block
+}
+/* Cabeçalhos */
+h1 {
+  color :#9cdc90;
+  font-size: 2.5rem;
+  margin :1rem 0;
+}
+h2 {
+  color :#7fbf75;
+  font-size: 2.5rem;
+  margin :1rem 0;
+}
+h3 {
+  color :#9cdc90;
+  font-size: 2.5rem;
+  margin :1rem 0;
+}
+h4{
+  color :#7fbf75;
+  font-size: 2.5rem;
+  margin :1rem 0;
+}
+h5 {
+  color :#9cdc90;
+  font-size: 2.5rem;
+  margin :1rem 0;
+}
+h6 {
+  color :#7fbf75;
+  font-size: 2.5rem;
+  margin :1rem 0;
+}
